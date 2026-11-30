@@ -1,4 +1,4 @@
-## Hola, soy Matías 👋
+## Hola, soy Matías 
 
 **Desarrollador Full Stack** · Tecnólogo en Informática (UTEC) · San Carlos, Maldonado, Uruguay
 
@@ -13,7 +13,7 @@ Me interesan el desarrollo web, el backend y los videojuegos.
 **Datos e integración:** PostgreSQL · MySQL · MariaDB · APIs REST · SOAP
 **Herramientas:** Git · GitHub · GitLab · GitHub Actions · Scrum
 
-### 📂 Proyectos destacados
+###  Proyectos destacados
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
@@ -23,8 +23,8 @@ Me interesan el desarrollo web, el backend y los videojuegos.
 | [Laboratorio-Programacion-Avanzada](https://github.com/Machichu/Laboratorio-Programacion-Avanzada) | Laboratorio final de Programación Avanzada | C++ |
 | [Tareas.NET](https://github.com/Machichu/Tareas.NET) | Ejercicios y tareas en .NET | C# · HTML |
 
-### 🌎 Idiomas
+###  Idiomas
 Español (nativo) · Inglés avanzado (Cambridge FCE)
 
-### 📫 Contacto
+###  Contacto
 [LinkedIn](https://www.linkedin.com/in/matias-rodriguez-088z4/) · rmatias088@gmail.com
