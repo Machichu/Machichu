@@ -6,7 +6,7 @@ Trabajo como desarrollador full stack en **SurHacienda**, donde construyo un das
 
 Me interesan el desarrollo web, el backend y los videojuegos.
 
-### 🛠️ Tecnologías
+###  Tecnologías
 
 **Frontend:** React · Angular · JavaScript · TypeScript · HTML · CSS · Vite · Recharts
 **Backend:** Java · C# / .NET · PHP / Laravel · Node.js · Python · C++
