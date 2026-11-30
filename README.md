@@ -1,16 +1,29 @@
-## Hi there 👋
+## Hola, soy Matías 👋
 
-<!--
-**Machichu/Machichu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador Full Stack** · Tecnólogo en Informática (UTEC) · San Carlos, Maldonado, Uruguay
 
-Here are some ideas to get you started:
+Trabajo como desarrollador full stack en **SurHacienda**, donde construyo un dashboard en React para visualizar datos comerciales: gráficos interactivos, filtros por categoría, sucursal y fechas, cálculos estadísticos sobre datos de PostgreSQL y autenticación de usuarios integrada con servicios SOAP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me interesan el desarrollo web, el backend y los videojuegos.
+
+### 🛠️ Tecnologías
+
+**Frontend:** React · Angular · JavaScript · TypeScript · HTML · CSS · Vite · Recharts
+**Backend:** Java · C# / .NET · PHP / Laravel · Node.js · Python · C++
+**Datos e integración:** PostgreSQL · MySQL · MariaDB · APIs REST · SOAP
+**Herramientas:** Git · GitHub · GitLab · Scrum
+
+### 📂 Proyectos destacados
+
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| [ProyectoNET](https://github.com/Machichu/ProyectoNET) | Proyecto del Taller .NET (UTEC), en equipo | C# · .NET · HTML/SCSS |
+| [CourrierFront](https://github.com/Machichu/CourrierFront) + [CourrierAPI](https://github.com/Machichu/CourrierAPI) | Sistema de gestión de envíos: frontend y API REST, en equipo | TypeScript · Laravel · MariaDB |
+| [Laboratorio-Programacion-Avanzada](https://github.com/Machichu/Laboratorio-Programacion-Avanzada) | Laboratorio final de Programación Avanzada | C++ |
+| [Tareas.NET](https://github.com/Machichu/Tareas.NET) | Ejercicios y tareas en .NET | C# · HTML |
+
+### 🌎 Idiomas
+Español (nativo) · Inglés avanzado (Cambridge FCE)
+
+### 📫 Contacto
+[LinkedIn](https://www.linkedin.com/in/matias-rodriguez-088z4/) · rmatias088@gmail.com
